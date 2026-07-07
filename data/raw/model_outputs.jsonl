@@ -1,0 +1,3 @@
+{"prompt":"请解释 SFT 与 DPO 在大模型后训练中的区别。","reference_keywords":["SFT","DPO","instruction","chosen/rejected","偏好"],"sft_answer":"SFT 是监督微调，使用 instruction-response 数据学习回答格式。DPO 使用 chosen/rejected 偏好对进一步优化模型偏好。","dpo_answer":"SFT 使用 instruction-response 数据让模型掌握任务格式和基础回答能力；DPO 使用 chosen/rejected 偏好对，让模型更倾向于完整、准确、符合格式的回答，通常接在 SFT 后用于偏好对齐。"}
+{"prompt":"如何为 CPT 数据做上线前清洗？","reference_keywords":["来源","去重","长度","敏感内容","比例"],"sft_answer":"CPT 数据要做清洗和去重。","dpo_answer":"CPT 数据清洗应检查语料来源可信度、重复文本、长度分布、控制字符、敏感内容和领域覆盖比例，并记录过滤原因，保证训练数据可追踪和可复现。"}
+{"prompt":"什么是 reward shaping？","reference_keywords":["奖励项","完整性","事实性","格式","安全"],"sft_answer":"reward shaping 是设置奖励。","dpo_answer":"Reward shaping 是把最终质量目标拆成可解释奖励项，例如完整性、事实性、格式遵循、安全边界和简洁度。它能增强评测信号，但需要控制权重，避免模型只迎合规则。"}

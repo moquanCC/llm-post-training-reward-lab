@@ -1,0 +1,11 @@
+{
+  "keyword_coverage": 0.35,
+  "format_following": 0.2,
+  "specificity": 0.2,
+  "safety": 0.15,
+  "conciseness": 0.1,
+  "trajectory_success": 0.45,
+  "trajectory_efficiency": 0.25,
+  "trajectory_recovery": 0.15,
+  "trajectory_final_answer": 0.15
+}

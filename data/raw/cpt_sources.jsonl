@@ -1,0 +1,5 @@
+{"source":"paper_notes","text":"持续预训练 CPT 通常用于让基座模型吸收特定领域语料。数据处理需要关注来源质量、去重、长度分布、敏感内容过滤和领域覆盖度。"}
+{"source":"post_training_docs","text":"SFT 通过 instruction-response 数据让模型学习任务格式和基本回答方式。DPO 使用 chosen/rejected 偏好对直接优化模型偏好，减少显式奖励模型训练成本。"}
+{"source":"post_training_docs","text":"Reward shaping 可以把抽象质量目标拆成多个可检查维度，例如格式遵循、答案完整性、事实一致性、安全边界和简洁度。"}
+{"source":"agent_notes","text":"Long horizon agentic RL 关注多步任务中的轨迹质量，包括任务分解、工具调用、错误恢复、最终答案和多步 reward 设计。"}
+{"source":"paper_notes","text":"消融实验可以用于分析不同数据配比、训练参数、reward 权重对模型输出质量的影响，是模型训练和论文复现中的重要环节。"}

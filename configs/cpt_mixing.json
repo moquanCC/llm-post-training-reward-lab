@@ -1,0 +1,9 @@
+{
+  "max_chars": 180,
+  "min_chars": 30,
+  "source_weights": {
+    "paper_notes": 1.0,
+    "post_training_docs": 1.2,
+    "agent_notes": 0.8
+  }
+}
